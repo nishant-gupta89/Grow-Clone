@@ -12,9 +12,10 @@ import LanguageSection from './Components/Language/LanguageSection'
 import Footer from './Components/Footer/Footer'
 import { Routes, Route } from 'react-router-dom'
 import IntradayScreener from './Pages/IntradayScreener/IntradayScreener'
-import ETFScreener from './Pages/EtfScreener/ETFScreener'
+
 import IpoDashboard from './Pages/Ipo Dashboard/IpoDashboard'
 import Mtf from './Pages/MTFs/Mtf'
+import { ETFScreener } from './Pages/EtfScreener/ETFScreener'
 
 
 
@@ -44,7 +45,7 @@ export const App = () => {
           }
         />
         <Route path="/intraday" element={<IntradayScreener />} />
-        <Route path="/etf-screener" element={<ETFScreener/>} /> 
+        <Route path="/etf-screener" element={<ETFScreener/>} />
         <Route path="/ipo" element={<IpoDashboard/>}/>
         <Route path="/mtf" element={<Mtf/>}/>
       </Routes>
