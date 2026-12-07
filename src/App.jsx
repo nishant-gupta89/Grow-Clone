@@ -15,7 +15,11 @@ import IntradayScreener from './Pages/IntradayScreener/IntradayScreener'
 
 import IpoDashboard from './Pages/Ipo Dashboard/IpoDashboard'
 import Mtf from './Pages/MTFs/Mtf'
-import { ETFScreener } from './Pages/EtfScreener/ETFScreener'
+import ETFScreener from './Pages/ETFScreener'
+
+
+
+
 
 
 
